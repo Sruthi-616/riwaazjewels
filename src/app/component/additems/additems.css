@@ -1,0 +1,15 @@
+form{
+    margin-left: 200px;
+    margin-top: 100px;
+    box-shadow: 1px 1px 2px 2px lightgray;
+    padding: 20px;
+
+    
+}
+.btn{
+    margin-left: 160px;
+    color: blue;
+}
+.btn:hover{
+    background-color: #0056b3;
+}

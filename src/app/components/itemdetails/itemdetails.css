@@ -1,0 +1,16 @@
+ img{
+    height: 400px;
+    width: 100%;
+    margin-top: 30px ;
+    
+}
+.p{
+    margin-left: 330px;
+
+}
+.b{
+    margin-left: 60px;
+}
+li{
+    list-style-type: none;
+}

@@ -1,0 +1,23 @@
+img{
+    height: 200px;
+    width: 250px;
+}
+.card{
+    height: 450px;
+    width: 350px;
+    margin-bottom: 50px;
+    box-shadow: 1px 1px 2px 2px whitesmoke;
+}
+img{
+    margin-left: 40px;
+}
+.btn{
+    margin-left: 60px;
+}
+.u{
+    margin-left: 180px;
+}
+.h{
+ margin-left: 170px;
+}
+

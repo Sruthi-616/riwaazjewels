@@ -1,0 +1,26 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  }
+  
+  .card {
+    animation: fadeIn 0.6s ease-in-out;
+    border-radius: 15px;
+  }
+  .pic{
+    position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: url('https://wallpapers.com/images/hd/jewellery-background-1920-x-1200-1xvpsv270v3xg2pu.jpg') center/cover no-repeat;
+  filter: blur(1px);
+  z-index: -1;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }

@@ -1,0 +1,58 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4" *ngFor="let a of myproducts">
+            <div class="card">
+                <div class="card-body">
+                    <img [src]="a.productImage" alt="i">
+                    <h2 class="text-center">{{a.productName}}</h2>
+                    <p class="ms-4">{{a.productDescription}}</p>
+                     <h3 class="text-center">{{a.productPrice | currency:'INR'}}</h3>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-danger" (click)="delete(a.productId)">Delete</button>
+                    <button class="btn btn-success" (click)="updatecontent(a)" data-bs-target="#updatemodal">Update</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div *ngIf="updateobj">
+        <div class="modal fade" id="updatemodal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="h">Update</h2>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div *ngIf="updateobj">
+                    <div class="modal-body">
+                        <div class="form-group">
+                            <label class="form-label">productName</label>
+                            <input type="text" class="form-control" [(ngModel)]="updateobj.productName">
+                            </div>
+                            <div class="form-group">
+                            <label class="form-label">productDescription</label>
+                            <input type="text" class="form-control" [(ngModel)]="updateobj.productDescription">
+                            </div>
+                            <div class="form-group">
+                            <label class="form-label">productCategory</label>
+                            <input type="text" class="form-control" [(ngModel)]="updateobj.productCategory">
+                            </div>
+                            <div class="form-group">
+                            <label class="form-label">productPrice</label>
+                            <input type="text" class="form-control" [(ngModel)]="updateobj.productPrice">
+                            </div>
+                             <div class="form-group">
+                            <label class="form-label">productImage</label>
+                            <input type="text" class="form-control" [(ngModel)]="updateobj.productImage">
+                            </div>
+                            <div class="form-group">
+                                <button class="btn btn-primary mt-5 u"  (click)="updatenow()" data-bs-dismiss="modal">Upadate</button>
+                            </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+</div>
+
+

@@ -1,0 +1,22 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-9">
+            <table class="table table-bordered table-stripped">
+             <tr>
+              <th>productId</th>
+              <th>productImage</th>
+              <th>order at</th>
+              <th>delivery location</th>
+           </tr>
+           <tr *ngFor="let p of products">
+             <td>{{p.productId}}</td>
+             <td><img [src]="p.productImage" height="100" width="100" alt=""></td>
+             <td>{{p.orderedDate | date:'dd/MM/yyyy'}}</td>
+             <td>{{p.address}}</td>
+            </tr>
+            </table>
+        </div>
+    </div>
+</div>
+

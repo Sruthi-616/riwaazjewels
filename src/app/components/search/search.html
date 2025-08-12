@@ -1,0 +1,21 @@
+<div class="container-fluid c">
+    <div class="search-contain">
+        <input type="search" [(ngModel)]="data" placeholder="Search here....." class="search-input">
+        <button class="search-button mt-3 mb-3 ms-3" (click)="searchnow()">Search</button>
+    </div>
+         <div class="row">
+        <div class="col-md-4" *ngFor="let a of products">
+            <div class="card">
+                <div class="card-body">
+                    <img [src]="a.productImage" alt="i">
+                    <h2 class="text-center">{{a.productName}}</h2>
+                    <p class="ms-5">{{a.productDescription}}</p>
+                </div>
+                <div class="card-footer">
+                    <h3 class="text-center">{{a.productPrice | currency:'INR'}}</h3>
+                </div>
+            </div>
+        </div>
+    </div>  
+ </div>
+            

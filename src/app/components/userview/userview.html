@@ -1,0 +1,21 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-4" *ngFor="let a of myproducts">
+            <a (click)="opendetails(a.productId)">
+            <div class="card">
+                <div class="card-body">
+                    <img [src]="a.productImage" class="image-fluid">
+                    <h2 class="text-center">{{a.productName}}</h2>
+                    <p class="ms-5">{{a.productDescription}}</p>
+                </div>
+                <div class="card-footer">
+                    <h3 class="text-center">{{a.productPrice | currency:'INR'}}</h3>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+
+

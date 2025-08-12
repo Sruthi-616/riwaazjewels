@@ -1,0 +1,25 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2">
+           <nav class="navbar">
+            
+              <ul class="navbar-nav">
+                  <li class="nav-item"><a routerLink="/admin/viewitems" class="nav-link"><i class="fa-solid fa-eye"></i>ViewItems</a></li>
+                  <li class="nav-item"><a routerLink="/admin/additems" class="nav-link"><i class="fa-solid fa-plus"></i>addItems</a></li>
+                  <li class="nav-item"><a routerLink="/admin/manageitems" class="nav-link">ManageItems</a></li>
+                  <li class="nav-item"><a routerLink="/admin/vieworders" class="nav-link">ViewOrders</a></li>
+                  <li class="nav-item"><a routerLink="" class="nav-link"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+              </ul>
+            
+            </nav>
+        </div>
+        <div class="col-md-10">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</div>            
+
+
+
+
+

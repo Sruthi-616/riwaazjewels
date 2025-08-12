@@ -1,0 +1,27 @@
+<img class="pic"src="https://wallpapers.com/images/hd/jewellery-background-1920-x-1200-1xvpsv270v3xg2pu.jpg"width="1530px"height="730px" alt="i">
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card shadow-5-strong p-4 bg-light" style="width: 100%; max-width: 400px;">
+    <h4 class="text-center mb-4">🔐 Login to Your Account</h4>
+
+    <form [formGroup]="loginform">
+  
+      <div class="form-outline mb-4">
+        <input type="text" id="username" formControlName="username" class="form-control" />
+        <label class="form-label" for="username">Username</label>
+      </div>
+
+     
+      <div class="form-outline mb-4">
+        <input type="password" id="password" formControlName="password" class="form-control" />
+        <label class="form-label" for="password">Password</label>
+      </div>
+
+     
+      <div class="text-center">
+        <button type="button" class="btn btn-primary btn-block mb-3" (click)="checklogin()">
+          <i class="fas fa-sign-in-alt me-2"></i> Login
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
